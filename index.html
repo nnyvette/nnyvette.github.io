@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yvette Niyokwizerwa — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: precise, quietly confident engineering student portfolio
+   IDEA: a materials lab datasheet — exact panels, one strong title strip
+   PICTURE: an atomic lattice slipping along a stacking fault, with its energy curve
+   COLOUR+TYPE: cobalt strip, white, ink, pale cobalt zones; Space Grotesk + Inter
+   LAYOUT: title strip, hero with lattice, ruled panels for research, projects, teams, skills */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e9ecf8);--mute:light-dark(#4a5068,#a3aac4);--zone:light-dark(#eef2ff,#121833);--line:light-dark(#d5dcf5,#232c52);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--co2)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:var(--co);color:#fff;padding:14px max(5vw,16px)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.strip b{font-family:"Space Grotesk";font-weight:600;font-size:17px}
+.strip nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.strip nav a{color:#fff;text-decoration:none;font-size:14px;padding:10px 0}
+.strip nav a:hover{text-decoration:underline}
+</style>
+<header class="strip"><div class="wrap">
+  <b>Yvette Niyokwizerwa</b>
+  <nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="#teams">Teams</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:600}
+.hero p.lead{font-size:17px;color:var(--mute);max-width:34em;margin:18px 0 22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:12px 10px 12px 0}
+.facts span{display:block;font-size:13px;color:var(--mute)}
+.facts strong{font-family:"Space Grotesk";font-size:20px;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--co2)}
+.btn.p{background:var(--co);border-color:var(--co);color:#fff}
+.lat{background:var(--zone);border:1px solid var(--line);border-radius:10px;padding:14px}
+.lat svg{display:block;width:100%;height:auto}
+.lat figcaption{font-size:13px;color:var(--mute);padding:8px 4px 0}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>Mechanical engineer studying how materials deform, atom by atom</h1>
+    <p class="lead">I'm a Mechanical Engineering student at the University of Oklahoma. I run molecular dynamics simulations of crystalline alloys and I'm looking for a Summer 2027 mechanical engineering internship.</p>
+    <div class="facts">
+      <div><span>Degree</span><strong>B.S. ME</strong></div>
+      <div><span>Graduating</span><strong>May 2028</strong></div>
+      <div><span>GPA</span><strong>3.51</strong></div>
+    </div>
+    <div class="btns">
+      <a class="btn p" href="mailto:nnyvette3@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/yvette-niyokwizerwa">LinkedIn</a>
+      <a class="btn" href="https://github.com/nnyvette">GitHub</a>
+    </div>
+  </div>
+  <figure class="lat" style="margin:0">
+    <svg viewBox="0 0 520 360" role="img" aria-label="Atomic lattice with the upper half slipped along a stacking fault plane, and the energy curve for that slip">
+      <defs>
+        <radialGradient id="at" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#6f8cff"/><stop offset="1" stop-color="#1240e0"/></radialGradient>
+        <radialGradient id="at2" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#ffb37a"/><stop offset="1" stop-color="#e2561a"/></radialGradient>
+      </defs>
+      <g id="atoms"></g>
+      <line x1="20" y1="148" x2="500" y2="148" stroke="#e2561a" stroke-width="2" stroke-dasharray="6 6"/>
+      <path d="M340 70 h90" stroke="#e2561a" stroke-width="3" marker-end="url(#ar)" fill="none"/>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e2561a"/></marker>
+      <rect x="20" y="236" width="480" height="110" rx="8" fill="var(--bg)" stroke="var(--line)"/>
+      <path id="gsfe" fill="none" stroke="var(--co2)" stroke-width="3"/>
+      <line x1="40" y1="326" x2="480" y2="326" stroke="var(--mute)" stroke-width="1"/>
+    </svg>
+    <figcaption>Slip along a stacking fault plane (dashed). Below it, an illustrative generalized stacking fault energy curve, the quantity my research computes in LAMMPS.</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.sec h2{font-size:clamp(28px,3.4vw,36px);font-weight:600;margin-bottom:22px}
+.zone{background:var(--zone)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column}
+.card h3{font-size:20px;font-weight:600}
+.meta{font-size:13px;color:var(--mute);margin:6px 0 10px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px}
+.tags span{font-size:13px;background:var(--zone);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+</style>
+<section class="band sec zone" id="research"><div class="wrap">
+  <h2>Research</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Research Assistant, molecular dynamics</h3>
+      <p class="meta">University of Oklahoma · April 2026 to present</p>
+      <ul>
+        <li>Run molecular dynamics simulations in LAMMPS to study the mechanical behavior and deformation of crystalline materials.</li>
+        <li>Use high-performance computing resources to run simulations and analyze generalized stacking fault energy (GSFE) in crystalline alloys.</li>
+      </ul>
+      <div class="tags"><span>LAMMPS</span><span>HPC</span><span>GSFE</span><span>Alloys</span></div>
+    </article>
+    <article class="card">
+      <h3>Agentic orchestration of atomistic simulations</h3>
+      <p class="meta">University of Oklahoma · 2026</p>
+      <ul>
+        <li>Exploring specialized AI agents that organize and coordinate molecular dynamics workflows: running simulations, organizing tasks, and analyzing results.</li>
+      </ul>
+      <div class="tags"><span>AI agents</span><span>Workflow automation</span><span>Molecular dynamics</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band sec" id="projects"><div class="wrap">
+  <h2>Engineering projects</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Simulation of crystalline materials</h3>
+      <p class="meta">University of Oklahoma · 2026</p>
+      <ul><li>Applying LAMMPS molecular dynamics to study atomistic interactions, generalized stacking fault energy, and deformation in crystalline materials.</li></ul>
+      <div class="tags"><span>LAMMPS</span><span>Materials science</span></div>
+    </article>
+    <article class="card">
+      <h3>Structural bridge design</h3>
+      <p class="meta">Statics course · 2025</p>
+      <ul>
+        <li>Designed and analyzed a bridge structure using statics: force distribution, equilibrium, and structural loading.</li>
+        <li>Modeled structural components in CAD and checked the design against basic structural requirements.</li>
+      </ul>
+      <div class="tags"><span>Statics</span><span>CAD</span><span>Fusion 360</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band sec zone" id="teams"><div class="wrap">
+  <h2>Teams and experience</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Sooner Racing Team</h3>
+      <p class="meta">Member · November 2026 to present</p>
+      <ul><li>Multidisciplinary student team designing, developing, and improving a race vehicle through hands-on engineering work.</li></ul>
+    </article>
+    <article class="card">
+      <h3>Design/Build/Fly</h3>
+      <p class="meta">Team member · sophomore year</p>
+      <ul><li>Student aerospace team designing, developing, and building an aircraft; collaborative design and build experience.</li></ul>
+    </article>
+    <article class="card">
+      <h3>Learning Spaces Technician</h3>
+      <p class="meta">OU Information Technology · August 2025 to present</p>
+      <ul><li>Maintain classroom technology and equipment, and troubleshoot technical issues to keep university learning spaces running.</li></ul>
+    </article>
+    <article class="card">
+      <h3>Leadership and involvement</h3>
+      <p class="meta">University of Oklahoma</p>
+      <ul>
+        <li>Tutor and Engineering Thinking Mentor, Transformative Tutoring Initiative</li>
+        <li>Society of Women Engineers member; WE26 Conference and Career Fair attendee</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:2px solid var(--co2)}
+.sk div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line)}
+.sk h3{font-size:17px;margin-bottom:8px}
+.sk p{margin:0;color:var(--mute)}
+.course{margin-top:22px;color:var(--mute)}
+.course b{color:var(--ink)}
+</style>
+<section class="band sec" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk">
+    <div><h3>Simulation and computing</h3><p>LAMMPS, molecular dynamics, simulation analysis, high-performance computing</p></div>
+    <div><h3>Design and engineering</h3><p>Fusion 360, CAD design, mechanical design principles, basic robotics, prototyping, engineering calculations</p></div>
+    <div><h3>Working style</h3><p>Technical troubleshooting, visual programming, design thinking, team collaboration, technical communication</p></div>
+  </div>
+  <p class="course"><b>Coursework:</b> statics, dynamics, mechanics of materials, fluid mechanics, thermodynamics, materials science, differential equations, Calculus I–III, physics (mechanics and electricity).</p>
+</div></section>
+
+<style>
+.foot{background:var(--co);color:#fff}
+.foot h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:12px}
+.foot p{margin:4px 0}
+.foot a{color:#fff}
+</style>
+<footer class="band foot" id="contact"><div class="wrap">
+  <h2>Let's talk about Summer 2027</h2>
+  <p>Open to mechanical engineering internships anywhere in the U.S.</p>
+  <p>Email: <a href="mailto:nnyvette3@gmail.com">nnyvette3@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/yvette-niyokwizerwa">linkedin.com/in/yvette-niyokwizerwa</a> · GitHub: <a href="https://github.com/nnyvette">github.com/nnyvette</a></p>
+  <p>Norman, Oklahoma</p>
+</div></footer>
+
+<script>
+{
+  const g=document.getElementById('atoms');let s='';
+  const dx=44,dy=36,x0=36;
+  for(let r=0;r<6;r++){
+    const y=40+r*dy+(r>=3?4:0);
+    const shift=(r%2?dx/2:0)+(r<3?dx/2:0);
+    for(let c=0;c<11;c++){
+      const x=x0+c*dx+shift-(r<3?dx/2:0)*0+0;
+      if(x>500)continue;
+      s+=`<ellipse cx="${x+3}" cy="${y+13}" rx="11" ry="4" fill="#000" opacity=".12"/><circle cx="${x}" cy="${y}" r="12" fill="url(#${r<3?'at2':'at'})"/>`;
+    }
+  }
+  g.innerHTML=s;
+  let d='';
+  for(let i=0;i<=100;i++){
+    const t=i/100,x=40+t*440;
+    const e=0.75*Math.sin(Math.PI*t)**2+0.25*Math.sin(Math.PI*t);
+    const y=326-e*72;
+    d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);
+  }
+  document.getElementById('gsfe').setAttribute('d',d);
+}
+</script>
+</body>
+</html>
